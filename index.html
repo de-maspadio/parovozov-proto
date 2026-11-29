@@ -1,0 +1,2352 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Паровозовъ — ресторан в Вологде</title>
+<meta name="description" content="Паровозовъ — семейный ресторан в Вологде. Вологодская кухня, проводники, подстаканники и поезд, который привозит к столу напитки.">
+<meta name="theme-color" content="#12211C">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Паровозовъ">
+<meta property="og:title" content="Паровозовъ — прототип сайта">
+<meta property="og:description" content="Поезд проезжает по странице, когда её листают. Демо-макет лендинга для ресторана «Паровозовъ», Вологда.">
+<meta property="og:url" content="https://de-maspadio.github.io/parovozov-proto/">
+<meta property="og:image" content="https://de-maspadio.github.io/parovozov-proto/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Prata&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#menu">Перейти к меню</a>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top" aria-label="Паровозовъ — наверх">
+    <span class="brand__seal"><img src="assets/logo.png" alt="" width="56" height="56"></span>
+    <span class="brand__text">
+      <span class="brand__name">Паровозовъ</span>
+      <span class="brand__city">Вологда</span>
+    </span>
+  </a>
+
+  <nav class="topbar__nav" aria-label="Основная навигация">
+    <a href="#about">О ресторане</a>
+    <a href="#menu">Меню</a>
+    <a href="#hall">Зал</a>
+    <a href="#booking">Бронь</a>
+  </nav>
+
+  <div class="topbar__act">
+    <div class="topbar__meta">
+      <p class="topbar__hours"><span class="dot" aria-hidden="true"></span><span class="hours-word">Ежедневно</span>&nbsp;11:00 — 00:00</p>
+      <a class="topbar__phone" href="tel:+79212576809">+7 (921) 257-68-09</a>
+    </div>
+    <a class="btn btn--primary topbar__cta" href="#booking">Забронировать</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ 1. ПЕРВЫЙ ЭКРАН ============ -->
+  <section class="hero" id="top">
+
+    <div class="hero__body">
+      <p class="kicker">Ресторан русской и вологодской кухни</p>
+      <h1 class="hero__title">Паровозовъ</h1>
+      <p class="hero__city"><span>Вологда</span><span class="hero__city-sep" aria-hidden="true"></span><span>Ленинградская, 97б</span></p>
+      <p class="hero__lead">Семейный ресторан с проводниками, подстаканниками и&nbsp;поездом, который привозит к&nbsp;столу напитки и&nbsp;небольшие заказы.</p>
+
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#booking">Забронировать стол</a>
+        <a class="btn btn--ghost" href="#menu">Меню<span class="btn__arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+
+    <div class="hero__loco" id="loco" aria-hidden="true">
+      <div class="loco__mirror">
+        <svg class="loco" viewBox="0 0 1800 934" focusable="false" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <clipPath id="wheelA"><circle cx="336" cy="694" r="166"></circle></clipPath>
+            <clipPath id="wheelB"><circle cx="720" cy="694" r="166"></circle></clipPath>
+            <mask id="wheelHoles" maskUnits="userSpaceOnUse" x="0" y="0" width="1800" height="934">
+              <rect x="0" y="0" width="1800" height="934" fill="#fff"></rect>
+              <circle cx="336" cy="694" r="166" fill="#000"></circle>
+              <circle cx="720" cy="694" r="166" fill="#000"></circle>
+            </mask>
+          </defs>
+          <image href="assets/loco.png" xlink:href="assets/loco.png" width="1800" height="934" mask="url(#wheelHoles)"></image>
+          <g class="loco__wheel" clip-path="url(#wheelA)" style="--cx:336px;--cy:694px">
+            <image href="assets/loco.png" xlink:href="assets/loco.png" width="1800" height="934"></image>
+          </g>
+          <g class="loco__wheel" clip-path="url(#wheelB)" style="--cx:720px;--cy:694px">
+            <image href="assets/loco.png" xlink:href="assets/loco.png" width="1800" height="934"></image>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="hero__floor" aria-hidden="true"></div>
+    <p class="hero__scroll" aria-hidden="true">листайте</p>
+  </section>
+
+  <!-- ============ 2. О РЕСТОРАНЕ ============ -->
+  <section class="about" id="about">
+    <div class="about__grid">
+      <div class="about__text">
+        <p class="section-label"><span>01</span> О ресторане</p>
+        <p class="about__lead">«Паровозовъ» — семейный ресторан на&nbsp;Ленинградской, 97б. Готовят вологодскую классику: щи, судака, грибы, каши в&nbsp;горшочках. По&nbsp;залу ходит маленький поезд — он&nbsp;привозит к&nbsp;столу напитки и&nbsp;небольшие заказы. Всё остальное — работа людей, и&nbsp;именно они делают этот ресторан рестораном.</p>
+
+        <dl class="venues">
+          <div class="venues__item">
+            <dt>Депо</dt>
+            <dd>ул. Ленинградская, 97б<br><a href="tel:+79212576809">+7 (921) 257-68-09</a></dd>
+          </div>
+          <div class="venues__item">
+            <dt>Вокзал</dt>
+            <dd>ул. Герцена, 2а<br><a href="tel:+79217162838">+7 (921) 716-28-38</a></dd>
+          </div>
+        </dl>
+      </div>
+
+      <figure class="about__figure">
+        <img src="assets/hall-4.jpg" alt="Роспись со старинным паровозом на кирпичной стене зала" width="1100" height="733" loading="lazy">
+        <figcaption>Стена в зале на Ленинградской</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 3. МЕНЮ ============ -->
+  <section class="menu" id="menu">
+    <div class="menu__inner">
+      <div class="menu__head">
+        <p class="section-label section-label--dark"><span>02</span> Меню</p>
+        <h2 class="menu__title">Что подают</h2>
+        <p class="menu__note">Цены и&nbsp;состав — из&nbsp;печатной карты «Паровозовъ. Путевой ресторан», ноябрь 2026. В&nbsp;зале и&nbsp;на&nbsp;доставку ассортимент может отличаться.</p>
+      </div>
+
+      <div class="menu__panelwrap">
+        <div class="menu__panel" id="menu-panel">
+      <!--MENU:START-->
+      <nav class="chips" aria-label="Категории меню">
+        <a class="chips__link" href="#c-cold" data-chip="c-cold">Холодные закуски<span>15</span></a>
+        <a class="chips__link" href="#c-salads" data-chip="c-salads">Салаты<span>13</span></a>
+        <a class="chips__link" href="#c-hot-appetizers" data-chip="c-hot-appetizers">Закуски<span>7</span></a>
+        <a class="chips__link" href="#c-soups" data-chip="c-soups">Супы<span>8</span></a>
+        <a class="chips__link" href="#c-hot" data-chip="c-hot">Горячее<span>25</span></a>
+        <a class="chips__link" href="#c-pasta" data-chip="c-pasta">Пасты<span>6</span></a>
+        <a class="chips__link" href="#c-sides" data-chip="c-sides">Гарниры<span>9</span></a>
+        <a class="chips__link" href="#c-bread" data-chip="c-bread">Хлеб<span>1</span></a>
+        <a class="chips__link" href="#c-desserts" data-chip="c-desserts">Десерты<span>13</span></a>
+        <a class="chips__link" href="#c-coffee" data-chip="c-coffee">Кофе<span>14</span></a>
+        <a class="chips__link" href="#c-tea" data-chip="c-tea">Чай<span>19</span></a>
+        <a class="chips__link" href="#c-drinks" data-chip="c-drinks">Напитки<span>14</span></a>
+        <a class="chips__link" href="#c-beer" data-chip="c-beer">Пиво<span>14</span></a>
+        <a class="chips__link" href="#c-wine" data-chip="c-wine">Вино<span>18</span></a>
+        <a class="chips__link" href="#c-bar" data-chip="c-bar">Бар<span>30</span></a>
+      </nav>
+
+      <div class="menu__body">
+    <section class="cat" id="c-cold" aria-labelledby="c-cold-t">
+      <header class="cat__head">
+        <h3 class="cat__title" id="c-cold-t">Холодные закуски</h3>
+        <span class="cat__count">15</span>
+        <button class="cat__toggle" type="button" aria-expanded="true" aria-controls="c-cold-b"><span class="cat__toggle-label">свернуть</span></button>
+      </header>
+      <ul class="dishes" id="c-cold-b">
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Рулетики из нежной семги со сливочным сыром и ореховым соусом<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">200 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">890 ₽</span>
+        </p>
+        <p class="dish__desc">Рулетики из семги с нежным сливочным сыром, каперсами и ореховым соусом</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Старорусская»</span>
+          <span class="dish__mass">300/300</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">490 ₽</span>
+        </p>
+        <p class="dish__desc">Сельдь атлантическая, лук красный, картофель эбзи печёный, масло оливковое, зелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Рижский деликатес»</span>
+          <span class="dish__mass">250 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">480 ₽</span>
+        </p>
+        <p class="dish__desc">Балтийские шпроты на чёрном хлебе с соусом «Цезарь», салатом айсберг, огурцом, помидором, чесноком и зеленью</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Серебро Балтики»</span>
+          <span class="dish__mass">250 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">480 ₽</span>
+        </p>
+        <p class="dish__desc">Балтийская килька на жареном бородинском хлебе с соусом «Цезарь», свежим огурцом, перепелиным яйцом и зеленью</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Форшмак с бородинским хрустящим хлебом<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">170 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">480 ₽</span>
+        </p>
+        <p class="dish__desc">Традиционный форшмак на основе рубленой сельди; подаётся с подсушенными бородинскими тостами, луком фри, черри и микрозеленью</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Неполный квартет»</span>
+          <span class="dish__mass">120/50/50</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">690 ₽</span>
+        </p>
+        <p class="dish__desc">Свинина сыровяленая, ростбиф, телячий язык, горчичный соус, корнишоны, микс салатов</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Язык с горчичным соусом</span>
+          <span class="dish__mass">100/50/40</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">680 ₽</span>
+        </p>
+        <p class="dish__desc">Язык говяжий, горчичный соус, салат микс, корнишоны, черри, зелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Царский шпик»</span>
+          <span class="dish__mass">100/50/50</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">490 ₽</span>
+        </p>
+        <p class="dish__desc">Сало копчёное, сало солёное, крутоны с чесноком, соус горчичный, зелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Артельные сыры</span>
+          <span class="dish__mass">200/60</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">620 ₽</span>
+        </p>
+        <p class="dish__desc">Сыры «дор блю», «пармезан», «сулугуни», «гауда», варенье, мёд, грецкий орех, физалис, виноград, мата</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Брускетта ассорти<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">270 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">780 ₽</span>
+        </p>
+        <p class="dish__desc">Набор брускетт с семгой и творожным сыром, с ростбифом и соусом «Цезарь», с овощами и соусом «песто»</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Эклеры ассорти<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">150 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">660 ₽</span>
+        </p>
+        <p class="dish__desc">Набор из трёх эклеров: со сливочным сыром и лососем, с соусом «гуакамоле» и креветкой, с творожным сыром и тар-таром из груши</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Домашние разносолы<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">360 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">580 ₽</span>
+        </p>
+        <p class="dish__desc">Маринованные чеснок, огурцы, помидорчики, черемша, квашеная капуста, морковь по-корейски, зелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Капуста из бочонка с клюквой и брусникой</span>
+          <span class="dish__mass">150 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">430 ₽</span>
+        </p>
+        <p class="dish__desc">Капуста квашеная, клюква, брусника, масло растительное, зелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Грузди с лучком и печёным деревенским картофелем</span>
+          <span class="dish__mass">250/250</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">740 ₽</span>
+        </p>
+        <p class="dish__desc">Грузди солёные, лук красный, картофель печёный, сметана, лук зелёный, микрозелень, клюква, масло монастырское</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Фермерские дары</span>
+          <span class="dish__mass">210 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Томаты, огурчики, редис, болгарский перец, зелень, растительное масло</p>
+      </li>
+      </ul>
+    </section>
+    <section class="cat" id="c-salads" aria-labelledby="c-salads-t">
+      <header class="cat__head">
+        <h3 class="cat__title" id="c-salads-t">Салаты</h3>
+        <span class="cat__count">13</span>
+        <button class="cat__toggle" type="button" aria-expanded="true" aria-controls="c-salads-b"><span class="cat__toggle-label">свернуть</span></button>
+      </header>
+      <ul class="dishes" id="c-salads-b">
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Цезарь» с креветками</span>
+          <span class="dish__mass">230 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">650 ₽</span>
+        </p>
+        <p class="dish__desc">Салат микс, крутоны, черри, сыр «пармезан», перепелиное яйцо, фирменная заправка</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Цезарь» с семгой</span>
+          <span class="dish__mass">230 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">650 ₽</span>
+        </p>
+        <p class="dish__desc">Салат микс, крутоны, черри, сыр «пармезан», перепелиное яйцо, фирменная заправка</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Цезарь» с нежной курочкой</span>
+          <span class="dish__mass">230 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">620 ₽</span>
+        </p>
+        <p class="dish__desc">Салат микс, крутоны, черри, сыр «пармезан», перепелиное яйцо, фирменная заправка</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">С рукколой и креветками</span>
+          <span class="dish__mass">250 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">790 ₽</span>
+        </p>
+        <p class="dish__desc">Руккола, авокадо, огурец, сыр «пармезан», креветки тигровые, яйцо пашот, помидоры, кедровые орешки, зелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Оливье с подкопчённой форелью<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">230 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">760 ₽</span>
+        </p>
+        <p class="dish__desc">Форель, картофель, морковь, огурцы, горошек зелёный, фирменная заправка, яйцо перепелиное, микрозелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Оливье с ростбифом и зёрнами граната<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">280 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">760 ₽</span>
+        </p>
+        <p class="dish__desc">Ростбиф, картофель, морковь, огурцы, горошек зелёный, зёрна граната, лук, зелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Тёплый салат «Вальдорф»</span>
+          <span class="dish__mass">260 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">740 ₽</span>
+        </p>
+        <p class="dish__desc">Филе свинины, бекон, салат микс, картофель, свежий огурец, черри, сыр «пармезан», сметанно-горчичный соус</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Гриль салат с соусом из можжевельника<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">280 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">890 ₽</span>
+        </p>
+        <p class="dish__desc">Говядина, картофель эбзи, кабачки, перец болгарский, малосольные огурцы, салат микс, редис, черри, киви, соус из можжевельника</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Салат с телятиной и груздями<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">300 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">790 ₽</span>
+        </p>
+        <p class="dish__desc">Ростбиф, грузди белые солёные, салат микс, картофель эбзи, яйцо перепелиное, лук красный, кинза, соус из можжевельника</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Тёплый салат с курицей и кунжутной заправкой</span>
+          <span class="dish__mass">270 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">590 ₽</span>
+        </p>
+        <p class="dish__desc">Филе куриное, огурцы, помидор, лук красный, болгарский перец, салат микс, кинза, редис, кунжут, баклажан, соус ореховый, микрозелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Салат с нежным говяжьим языком в сметанно-горчичном соусе</span>
+          <span class="dish__mass">260 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">690 ₽</span>
+        </p>
+        <p class="dish__desc">Язык говяжий, корнишоны маринованные, перец болгарский, микс салат, черри, яйцо перепелиное, лук фри, фирменный соус, микрозелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Греческий</span>
+          <span class="dish__mass">250 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">490 ₽</span>
+        </p>
+        <p class="dish__desc">Перец болгарский, помидор, огурец, сыр «фета», маслины, красный лук, салат микс, оливковое масло, зелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">С хрустящими баклажанами</span>
+          <span class="dish__mass">250 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">590 ₽</span>
+        </p>
+        <p class="dish__desc">Баклажаны, помидоры, перец печёный болгарский, кинза, соус сладкий чили, соус терияки, масло кукурузное, сыр «фета»</p>
+      </li>
+      </ul>
+    </section>
+    <section class="cat" id="c-hot-appetizers" aria-labelledby="c-hot-appetizers-t">
+      <header class="cat__head">
+        <h3 class="cat__title" id="c-hot-appetizers-t">Горячие закуски</h3>
+        <span class="cat__count">7</span>
+      </header>
+      <ul class="dishes" id="c-hot-appetizers-b">
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Креветки на гриле со спайси-соусом</span>
+          <span class="dish__mass">170/50</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">750 ₽</span>
+        </p>
+        <p class="dish__desc">Нежные тигровые креветки, черри, руккола, лайм, спайси-соус</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Бургер с мраморной говядиной и картофелем фри</span>
+          <span class="dish__mass">350/100</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">780 ₽</span>
+        </p>
+        <p class="dish__desc">Булочка для бургера, рубленая котлета из мраморной говядины, бекон, салат «Айсберг», огурец солёный, помидор свежий, лук красный, сыр, картофель фри, соус сырный</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Бургер с курицей и картофелем фри</span>
+          <span class="dish__mass">350/100</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">770 ₽</span>
+        </p>
+        <p class="dish__desc">Булочка для бургера, котлета куриная, бекон, салат «Айсберг», корнишоны маринованные, помидор, сыр, лук, картофель фри, соус сырный</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Пивная тарелка</span>
+          <span class="dish__mass">750/100</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">1 490 ₽</span>
+        </p>
+        <p class="dish__desc">Колбаски пивные, луковые кольца, крутоны с чесночным соусом, сырные палочки, картошка фри, соус острый и сырный чесночный</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Сырные палочки</span>
+          <span class="dish__mass">130/50</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">360 ₽</span>
+        </p>
+        <p class="dish__desc">Сырные палочки, соус сырный, клюквенный, кетчуп на выбор</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Брецель с домашним паштетом и луковым джемом</span>
+          <span class="dish__mass">150/15/20</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">480 ₽</span>
+        </p>
+        <p class="dish__desc">Пшеничный брецель с солью, паштет из куриной печени, луковый джем, микрозелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Крутоны с чесноком и сыром</span>
+          <span class="dish__mass">210/50</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">290 ₽</span>
+        </p>
+        <p class="dish__desc">Хлеб ржаной, чеснок, сыр «гауда», соус чесночный</p>
+      </li>
+      </ul>
+    </section>
+    <section class="cat" id="c-soups" aria-labelledby="c-soups-t">
+      <header class="cat__head">
+        <h3 class="cat__title" id="c-soups-t">Супы</h3>
+        <span class="cat__count">8</span>
+      </header>
+      <ul class="dishes" id="c-soups-b">
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Уха «По-Вологодски»</span>
+          <span class="dish__mass">300 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">590 ₽</span>
+        </p>
+        <p class="dish__desc">Филе судака, морковь, лук репчатый, лук порей, картофель, зелень, стрелка зелёного лука; подаётся со свежим хлебом и рюмкой водки</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Щи белозерские со снетками</span>
+          <span class="dish__mass">350 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">490 ₽</span>
+        </p>
+        <p class="dish__desc">Снеток, капуста квашеная, лук, лук порей, морковь, сельдерей, чесночные гренки, специи</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Солянка мясная сборная</span>
+          <span class="dish__mass">300 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">590 ₽</span>
+        </p>
+        <p class="dish__desc">Четыре вида мяса, лук репчатый, огурец солёный, каперсы, маслины, специи, зелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Борщ</span>
+          <span class="dish__mass">300 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">490 ₽</span>
+        </p>
+        <p class="dish__desc">Говядина, свёкла, лук репчатый, морковь, чеснок, уксус, специи, зелень; подаётся со сметаной, салом и ароматным монастырским хлебом</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Бульон куриный с крутонами</span>
+          <span class="dish__mass">300 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Филе курицы, лапша, яйцо перепелиное, крутоны, специи, зелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Сырный крем-суп с беконом и луком фри</span>
+          <span class="dish__mass">300 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">490 ₽</span>
+        </p>
+        <p class="dish__desc">Картофель, морковь, сельдерей, чеснок, лук репчатый, сыр плавленый, сливки, бекон, лук фри, крутоны, зелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Тыквенный крем-суп с креветкой, кедровыми орешками и гречкой</span>
+          <span class="dish__mass">300 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">490 ₽</span>
+        </p>
+        <p class="dish__desc">Тыква, тыквенные семечки, лук порей, орешки кедровые, креветка тигровая, масло сливочное, сливки, кинза, соус черемшовый, крутоны</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Крем-суп из белых грибов</span>
+          <span class="dish__mass">300 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">490 ₽</span>
+        </p>
+        <p class="dish__desc">Белые грибы, картофель, лук репчатый, сливки, шампиньоны, крутоны</p>
+      </li>
+      </ul>
+    </section>
+    <section class="cat" id="c-hot" aria-labelledby="c-hot-t">
+      <header class="cat__head">
+        <h3 class="cat__title" id="c-hot-t">Горячие блюда</h3>
+        <span class="cat__count">25</span>
+        <button class="cat__toggle" type="button" aria-expanded="true" aria-controls="c-hot-b"><span class="cat__toggle-label">свернуть</span></button>
+      </header>
+      <ul class="dishes" id="c-hot-b">
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Стейк из семги с жареным айсбергом</span>
+          <span class="dish__mass">130/150</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">1 240 ₽</span>
+        </p>
+        <p class="dish__desc">Филе семги, айсберг, салат микс, черри, крем бальзамик</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Вологодский судак с овощами в сливочном соусе</span>
+          <span class="dish__mass">350 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">1 100 ₽</span>
+        </p>
+        <p class="dish__desc">Филе судака, лук порей, стебель сельдерея, салат микс, овощи, сливки</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Ржаная котлетка с семгой и вологодским судаком на подушке из картофельного пюре и шпинатного соуса<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">440 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">990 ₽</span>
+        </p>
+        <p class="dish__desc">Филе семги, филе судака с брокколи в шпинатном соусе на ржаной котлетке и картофельном пюре</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Котлеты из щуки с картофельным пюре и зелёным маслом</span>
+          <span class="dish__mass">160/150</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">830 ₽</span>
+        </p>
+        <p class="dish__desc">Классическое картофельное пюре с котлетами из щуки вологодских рек</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Скоблянка</span>
+          <span class="dish__mass">400 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">980 ₽</span>
+        </p>
+        <p class="dish__desc">Филе семги, филе судака, картофель эбзи, стебель сельдерея, лук порей, сливки, сыр; блюдо подаётся на сковороде</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Скоблянка мясная</span>
+          <span class="dish__mass">200/150</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">980 ₽</span>
+        </p>
+        <p class="dish__desc">Филе куриное, филе свинины, филе говядины, картофель по-деревенски, лук, корнишоны маринованные, сливки, черри, микрозелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Пельмени самолепные, как у мамы</span>
+          <span class="dish__mass">250/50</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">590 ₽</span>
+        </p>
+        <p class="dish__desc">Для наших гостей мы взяли настоящие домашние пельмени с нежным вкусом мяса: лук, специи, чеснок — как в любимой маминой посуде</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Вареники с картофелем и белыми грибами</span>
+          <span class="dish__mass">250/50</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">560 ₽</span>
+        </p>
+        <p class="dish__desc">Нежные ароматные вареники с начинкой из деревенского картофеля и белых лесных грибов, дополненные сметаной, луком фри и микрозеленью</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Стейк мачете</span>
+          <span class="dish__mass">100 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">490 ₽</span>
+        </p>
+        <p class="dish__desc">Говядина, диафрагма зернового откорма, черри, салат микс, соус на выбор: деми гласс, острый с кинзой, сливочный с белыми грибами</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Стейк рибай</span>
+          <span class="dish__mass">100 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">760 ₽</span>
+        </p>
+        <p class="dish__desc">Говядина мраморная зернового откорма, черри, салат микс, апельсин, соус на выбор: деми гласс, острый с кинзой, сливочный с белыми грибами</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Телячья печень с пюре из цветной капусты</span>
+          <span class="dish__mass">150/150</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">1 100 ₽</span>
+        </p>
+        <p class="dish__desc">Телячья печень на подушке из пюре цветной капусты, микрозелень, красное масло</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Таранчук с бараниной<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">450 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">990 ₽</span>
+        </p>
+        <p class="dish__desc">Старинное блюдо русской кухни, особенностью которого является длительное томление мяса в малом количестве воды: филе баранины, лук, чеснок, концентрат красного уксуса, клюква, свежий зелёный лук, кинза; дополнено монастырским хлебом</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Ржаная котлетка с телятиной и белыми грибами<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">400 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">990 ₽</span>
+        </p>
+        <p class="dish__desc">Нежнейшее филе телятины с белыми грибами, консервированными огурцами, вологодской сметаной и луком фри на ржаной котлетке с картошкой</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Ушное с телятиной</span>
+          <span class="dish__mass">450 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">890 ₽</span>
+        </p>
+        <p class="dish__desc">Старинное русское блюдо, сочетающее бульон и жаркое: говядина, бекон, лук, морковь, картофель, лавровый лист, лук зелёный, монастырский хлеб. Ушное щедро посыпано бородинской крошкой, подаётся с вологодской сметаной</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Бифштекс из мяса лося с маринованной капустой «провансаль» и малосольными огурчиками</span>
+          <span class="dish__mass">350 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">890 ₽</span>
+        </p>
+        <p class="dish__desc">Бифштекс из мяса лося, дополненный маринованной капустой, малосольными огурчиками, клюквенным соусом и черри</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Стейк из свинины с картофелем по-домашнему</span>
+          <span class="dish__mass">150/150/50</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">870 ₽</span>
+        </p>
+        <p class="dish__desc">Карбонат свиной, картофель, соус острый с кинзой, черри, салат микс, микрозелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Каша гречневая в горшочке с говядиной<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">400 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">690 ₽</span>
+        </p>
+        <p class="dish__desc">Говядина, гречка, лук, морковь, шампиньоны, масло сливочное, специи</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Куриное филе с картофельным салатом</span>
+          <span class="dish__mass">250 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">690 ₽</span>
+        </p>
+        <p class="dish__desc">Филе куриное, картофель эбзи, помидоры вяленые, горошек зелёный, шампиньоны, соус чили, черри, салат микс, крем бальзамик</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Ножка кролика в сметане с крем-картофелем</span>
+          <span class="dish__mass">350 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">890 ₽</span>
+        </p>
+        <p class="dish__desc">Кролик, вологодская сметана, картофель, зелёное масло, черри, микрозелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Утиная грудка с морковным пюре и пряной грушей</span>
+          <span class="dish__mass">300 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">760 ₽</span>
+        </p>
+        <p class="dish__desc">Филе утки, пюре из моркови, груша, соус клюквенный, черри, крем бальзамик, салат микс</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Язык запечённый с овощами</span>
+          <span class="dish__mass">300/50</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">910 ₽</span>
+        </p>
+        <p class="dish__desc">Язык говяжий, перец болгарский, баклажан, кабачки, помидор, сыр, грибной соус, салат микс</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Язык глазированный красным суслом с нежной перловкой в сливочно-грибном соусе<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">300 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">910 ₽</span>
+        </p>
+        <p class="dish__desc">Язык говяжий, квасное сусло, перловка, лук, шампиньоны, масло сливочное вологодское, масло зелёное, лук порей, лук фри, соус сливочный с белыми грибами</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Ржаная котлетка с груздями и вологодским бородинским хлебом<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">400 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">880 ₽</span>
+        </p>
+        <p class="dish__desc">Соте из груздей, картофельное пюре, лук пассерованный, на ржаной котлетке, со сметанным соусом и зелёным луком, дополненные вареньем из сосновых шишек и северными ягодами</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Жаркое на сковороде с грибами</span>
+          <span class="dish__mass">350/40</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">790 ₽</span>
+        </p>
+        <p class="dish__desc">Картофель, лук, колбаски, бекон, шампиньоны, опята маринованные, огурцы маринованные, зелень, черри, соус сметанный с зелёным луком</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Жаркое на сковороде с говядиной в остром соусе<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">420 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">820 ₽</span>
+        </p>
+        <p class="dish__desc">Картофель, филе говядины, колбаски к пиву, перец болгарский, лук, черри, зелень, соус острый с кинзой</p>
+      </li>
+      </ul>
+    </section>
+    <section class="cat" id="c-pasta" aria-labelledby="c-pasta-t">
+      <header class="cat__head">
+        <h3 class="cat__title" id="c-pasta-t">Пасты</h3>
+        <span class="cat__count">6</span>
+      </header>
+      <ul class="dishes" id="c-pasta-b">
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">С семгой, креветками и красной икрой</span>
+          <span class="dish__mass">360 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">790 ₽</span>
+        </p>
+        <p class="dish__desc">Паста, филе семги, креветки тигровые, красная икра, вино белое, сливки, сыр «пармезан», черри, микрозелень</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Карбонара»</span>
+          <span class="dish__mass">300 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">620 ₽</span>
+        </p>
+        <p class="dish__desc">Паста, бекон, сливки, белое вино, сыр «пармезан», черри, яичный желток, бальзамик</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Пенне с телячьими щечками в перечном соусе<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">300 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">760 ₽</span>
+        </p>
+        <p class="dish__desc">Паста, томлёная щека, сливки, лук, шампиньоны, черри, сыр «пармезан», микрозелень, перечный соус</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">С курицей и белыми грибами</span>
+          <span class="dish__mass">300 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">620 ₽</span>
+        </p>
+        <p class="dish__desc">Паста, филе куриное, белые грибы, кабачки, лук порей, сельдерей, чеснок, белое вино, сливки, специи, сыр «пармезан», бальзамик, черри</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Овощная</span>
+          <span class="dish__mass">300 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">370 ₽</span>
+        </p>
+        <p class="dish__desc">Паста, перец болгарский, морковь, сельдерей, шампиньоны, лук порей, кабачки, помидоры черри, соус «помодоро»</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Ризотто с креветками и вялеными томатами</span>
+          <span class="dish__mass">300 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">620 ₽</span>
+        </p>
+        <p class="dish__desc">Рис, креветки тигровые, лук, чеснок, соус «песто», сыр «пармезан», томаты вяленые, сливочное масло</p>
+      </li>
+      </ul>
+    </section>
+    <section class="cat" id="c-sides" aria-labelledby="c-sides-t">
+      <header class="cat__head">
+        <h3 class="cat__title" id="c-sides-t">Гарниры и соусы</h3>
+        <span class="cat__count">9</span>
+        <button class="cat__toggle" type="button" aria-expanded="true" aria-controls="c-sides-b"><span class="cat__toggle-label">свернуть</span></button>
+      </header>
+      <ul class="dishes" id="c-sides-b">
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Пюре картофельное</span>
+          <span class="dish__mass">150 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">250 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Картофель фри</span>
+          <span class="dish__mass">150 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">250 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Картофель по-деревенски</span>
+          <span class="dish__mass">150 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">250 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Печёный картофель</span>
+          <span class="dish__mass">150 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">250 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Батат фри<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">150 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">250 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Свежие овощи с «Песто»</span>
+          <span class="dish__mass">150 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">250 ₽</span>
+        </p>
+        <p class="dish__desc">Огурец, помидор, перец болгарский, зелень, соус «песто»</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Овощи гриль</span>
+          <span class="dish__mass">150 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">250 ₽</span>
+        </p>
+        <p class="dish__desc">Помидор, баклажан, кабачки, перец болгарский, шампиньоны, сельдерей</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Капуста «Провансаль»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">150 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">250 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Соусы</span>
+          <span class="dish__mass">50 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">80 ₽</span>
+        </p>
+        <p class="dish__desc">Чесночный, с белыми грибами, острый с кинзой, с рыжиками, горчичный, блю-чиз</p>
+      </li>
+      </ul>
+    </section>
+    <section class="cat" id="c-bread" aria-labelledby="c-bread-t">
+      <header class="cat__head">
+        <h3 class="cat__title" id="c-bread-t">Хлебная корзина</h3>
+        <span class="cat__count">1</span>
+      </header>
+      <ul class="dishes" id="c-bread-b">
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Корзинка свежевыпеченного хлеба со сливочным вологодским маслом и чёрной четверговой солью</span>
+          <span class="dish__mass">160/50</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">300 ₽</span>
+        </p>
+        <p class="dish__desc">Пшеничный, ржаной, бородинский хлеб</p>
+      </li>
+      </ul>
+    </section>
+    <section class="cat" id="c-desserts" aria-labelledby="c-desserts-t">
+      <header class="cat__head">
+        <h3 class="cat__title" id="c-desserts-t">Десерты</h3>
+        <span class="cat__count">13</span>
+        <button class="cat__toggle" type="button" aria-expanded="true" aria-controls="c-desserts-b"><span class="cat__toggle-label">свернуть</span></button>
+      </header>
+      <ul class="dishes" id="c-desserts-b">
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Торт «Прага»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">130 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Классический шоколадный бисквит с кремовой прослойкой из тёмного и молочного шоколада, покрытый шоколадной глазурью</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Корпусное пирожное малинка<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">90 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Популярный десерт, хрустящий корпус из белого шоколада, нежная начинка на основе сливок с лимонным характером и сердцевиной из малинового конфи</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Пирог три молока с мороженым<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">130 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Пористый бисквит, пропитанный тремя видами молока-сгущённым, топлёным и классическим, дополненный шариком домашнего мороженого и ягодным соусом</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Меренговый рулет с малиной и фисташками</span>
+          <span class="dish__mass">130 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Изящный десерт: в котором вы найдёте сочетание хрустящего безе и мягкого марккарпоне со спелыми ягодами малины, дополненного слегка обжаренными фисташками</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Морковно-карамельный торт</span>
+          <span class="dish__mass">140 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Влажный бисквит с добавлением сочной морковки, грецкого ореха, апельсина, с прослойкой cream-чиза; покрытый домашним карамельным кремом, торт украшен карамелизированным попкорном</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Орешки с вареной сгущёнкой<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">150 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Орешки приедут к вам на паровозе в индивидуальном подстаканнике</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Каша «Гурьевская»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">250 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Каша из манной крупы на топленом молоке с лесными ягодами, дополненный клубничным вареньем и грецкими орехами</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Сырники со свежими ягодами и сметанным соусом</span>
+          <span class="dish__mass">150/150</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">410 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Северные ягоды со сгущённым молоком<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">150 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">370 ₽</span>
+        </p>
+        <p class="dish__desc">Клюква, облепиха, брусника, кедровые орешки, сгущённое молоко</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Леденец «Паровозовъ»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">30 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">100 ₽</span>
+        </p>
+        <p class="dish__desc">Яркий леденец ручной работы с фирменным логотипом на сахарной сосульке бывает</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Тот самый стаканчик вологодского мороженого с голубикой</span>
+          <span class="dish__mass">100/20</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">370 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Шарик мороженого в ассортименте</span>
+          <span class="dish__mass">50 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">110 ₽</span>
+        </p>
+        <p class="dish__desc">Мороженое можно дополнить тёртым шоколадом, маршмеллоу, сиропом, орешками</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Фруктовое ассорти</span>
+          <span class="dish__mass">700 г</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">760 ₽</span>
+        </p>
+        <p class="dish__desc">Сезонные фрукты</p>
+      </li>
+      </ul>
+    </section>
+    <section class="cat" id="c-coffee" aria-labelledby="c-coffee-t">
+      <header class="cat__head">
+        <h3 class="cat__title" id="c-coffee-t">Кофе</h3>
+        <span class="cat__count">14</span>
+        <button class="cat__toggle" type="button" aria-expanded="true" aria-controls="c-coffee-b"><span class="cat__toggle-label">свернуть</span></button>
+      </header>
+      <ul class="dishes" id="c-coffee-b">
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Эспрессо»</span>
+          <span class="dish__mass">40 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">180 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Эспрессо двойной»</span>
+          <span class="dish__mass">60 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">220 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Американо»</span>
+          <span class="dish__mass">180 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">180 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Американо двойной»</span>
+          <span class="dish__mass">300 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">220 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Капучино»</span>
+          <span class="dish__mass">180 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">220 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Капучино двойной»</span>
+          <span class="dish__mass">300 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">260 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Капучино сосновый с малиновой крошкой<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">180 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">270 ₽</span>
+        </p>
+        <p class="dish__desc">В ассортименте</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Латте»</span>
+          <span class="dish__mass">250 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">250 ₽</span>
+        </p>
+        <p class="dish__desc">В ассортименте</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Раф»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">250 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">340 ₽</span>
+        </p>
+        <p class="dish__desc">В ассортименте</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Авторский раф кленовый с морской солью<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">250 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">340 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Айс раф с вологодским мороженым<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">350 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">350 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Авторский раф с кедровыми орешками и сокольской сгущёнкой</span>
+          <span class="dish__mass">250 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">340 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Классический напиток какао с маршмеллоу и сиропом</span>
+          <span class="dish__mass">250 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">260 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Сироп в ассортименте</span>
+          <span class="dish__mass">30 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">50 ₽</span>
+        </p>
+        <p class="dish__desc">Напитки вы можете дополнить сиропом, который у нас присутствует в ассортименте</p>
+      </li>
+      </ul>
+    </section>
+    <section class="cat" id="c-tea" aria-labelledby="c-tea-t">
+      <header class="cat__head">
+        <h3 class="cat__title" id="c-tea-t">Чай и домашние напитки</h3>
+        <span class="cat__count">19</span>
+        <button class="cat__toggle" type="button" aria-expanded="true" aria-controls="c-tea-b"><span class="cat__toggle-label">свернуть</span></button>
+      </header>
+      <ul class="dishes" id="c-tea-b">
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Сенча»</span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">270 ₽</span>
+        </p>
+        <p class="dish__desc">Сорт зелёного чая, производство в Японии</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Ассам»</span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">270 ₽</span>
+        </p>
+        <p class="dish__desc">Сорт чёрного крупнолистового чая, выращиваемого на северо-востоке Индии</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Чабрец»</span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">270 ₽</span>
+        </p>
+        <p class="dish__desc">Классический чёрный чай с чабрецом</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Эрл грей»</span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">270 ₽</span>
+        </p>
+        <p class="dish__desc">Классический чёрный чай с бергамотом</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Наглый фрукт»</span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">270 ₽</span>
+        </p>
+        <p class="dish__desc">Чайный напиток на основе гибискуса с кусочками яблока и папайи, боярышника и изюма</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Молочный улун»</span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">270 ₽</span>
+        </p>
+        <p class="dish__desc">Крупнолистовой чай, обладающий нежно-сливочным вкусом и ароматом</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Пуэр»</span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">270 ₽</span>
+        </p>
+        <p class="dish__desc">Крупнолистовой пуэр из провинции Юньнань</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Зелёный чай с жасмином</span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">270 ₽</span>
+        </p>
+        <p class="dish__desc">Сорт зелёного чая с жасмином</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Иван чай<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">270 ₽</span>
+        </p>
+        <p class="dish__desc">Традиционный вологодский напиток, обладающий приятным вкусом и ароматом. Мощный антиоксидант, противовирусное и противовоспалительное средство</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Травяной сбор</span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">270 ₽</span>
+        </p>
+        <p class="dish__desc">Душистые травы, ягоды брусники, лепестки календулы, кусочки яблока и груши</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Старая Вологда»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">220 ₽</span>
+        </p>
+        <p class="dish__desc">Традиционный северный бальзам на морсах и настойках, травы и ягоды, собранные в Вологодской области</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Глинтвейн ягодный безалкогольный / алкогольный</span>
+          <span class="dish__mass">250 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">340 / 390 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Вологодский сбор с сосновыми шишками<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">310 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Облепихово-имбирный чай<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">310 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Чай малина-брусника</span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">310 ₽</span>
+        </p>
+        <p class="dish__desc">Чёрный чай, малина, брусника, лимон, мёд, мята</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Чай яблочный пряный<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">310 ₽</span>
+        </p>
+        <p class="dish__desc">Яблоко, апельсин, корица, бадьян, мята, мёд, чай чёрный</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Чай смородина-вишня</span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">310 ₽</span>
+        </p>
+        <p class="dish__desc">Смородина, вишнёвый сок, мёд, лимон, мята, чай чёрный</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Чай малиновый с сосновыми шишками<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">310 ₽</span>
+        </p>
+        <p class="dish__desc">Чай чёрный, малина, сироп малиновый, лимон, мята, цукаты из сосновых шишек</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Отвар из шиповника с мятой и лимоном<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">250 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">190 ₽</span>
+        </p>
+        <p class="dish__desc">Шиповник, лайм, сахар, мята</p>
+      </li>
+      </ul>
+    </section>
+    <section class="cat" id="c-drinks" aria-labelledby="c-drinks-t">
+      <header class="cat__head">
+        <h3 class="cat__title" id="c-drinks-t">Напитки</h3>
+        <span class="cat__count">14</span>
+        <button class="cat__toggle" type="button" aria-expanded="true" aria-controls="c-drinks-b"><span class="cat__toggle-label">свернуть</span></button>
+      </header>
+      <ul class="dishes" id="c-drinks-b">
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Молочный коктейль «Банановый»</span>
+          <span class="dish__mass">350 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">440 ₽</span>
+        </p>
+        <p class="dish__desc">Мороженое, молоко, банан, сахарная вата, карамель малиновое</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Молочный коктейль «Орео»</span>
+          <span class="dish__mass">350 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">440 ₽</span>
+        </p>
+        <p class="dish__desc">Мороженое, молоко, печенье «Орео», сахарная вата, карамельное молоко</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Молочный коктейль «Ванильный»</span>
+          <span class="dish__mass">350 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">440 ₽</span>
+        </p>
+        <p class="dish__desc">Мороженое, молоко, сироп ванильный, карамель</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Лимонад малиновый</span>
+          <span class="dish__mass">350 / 1400 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">340 / 1 190 ₽</span>
+        </p>
+        <p class="dish__desc">Малина, мята, малиновый сироп, лимонный концентрат, содовая</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Лимонад «Лаванда-чёрная смородина»</span>
+          <span class="dish__mass">350 / 1400 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">340 / 1 190 ₽</span>
+        </p>
+        <p class="dish__desc">Смородина, лаванда, сироп, мята, содовая</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Лимонад личи-маракуйя</span>
+          <span class="dish__mass">350 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">340 ₽</span>
+        </p>
+        <p class="dish__desc">Сироп, дюшес болл со вкусом личи, чай голубой анчан, содовая</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Лимонад «Щавель-апельсин»</span>
+          <span class="dish__mass">350 / 1400 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">340 / 1 190 ₽</span>
+        </p>
+        <p class="dish__desc">Щавель, апельсиновый сок, содовая</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Лимонад кленовый с розмарином</span>
+          <span class="dish__mass">350 / 1400 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">340 / 1 190 ₽</span>
+        </p>
+        <p class="dish__desc">Кленовый сироп, содовая, апельсиновый фреш, розмарин, мята</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Квас домашний</span>
+          <span class="dish__mass">330 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">280 ₽</span>
+        </p>
+        <p class="dish__desc">Классический хлебный квас</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Соки в ассортименте</span>
+          <span class="dish__mass">250 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">170 ₽</span>
+        </p>
+        <p class="dish__desc">Яблочный, апельсиновый, томатный, мультифруктовый, ананасовый, вишнёвый</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Морс ягодный</span>
+          <span class="dish__mass">250 / 1000 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">100 / 350 ₽</span>
+        </p>
+        <p class="dish__desc">Клюква, облепиха</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Вода газ/негаз</span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">120 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Природная минеральная вода «Боржоми»</span>
+          <span class="dish__mass">330 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">320 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Добрый кола</span>
+          <span class="dish__mass">330 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">290 ₽</span>
+        </p>
+      </li>
+      </ul>
+    </section>
+    <section class="cat" id="c-beer" aria-labelledby="c-beer-t">
+      <header class="cat__head">
+        <h3 class="cat__title" id="c-beer-t">Пиво и медовуха</h3>
+        <span class="cat__count">14</span>
+        <button class="cat__toggle" type="button" aria-expanded="true" aria-controls="c-beer-b"><span class="cat__toggle-label">свернуть</span></button>
+      </header>
+      <ul class="dishes" id="c-beer-b">
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Стелла Артуа»</span>
+          <span class="dish__mass">390 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Разливное, 4,8%</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Амбервайс»</span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Разливное, 5,3%</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«АББЕ Брюн»</span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Разливное, 6,5%</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Коникс ИПА Оверфол<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">450 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Крафтовое, 6,5%</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Коникс Мон Шер Кассис<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">450 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Крафтовое, 4,5%</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Коникс Мюних Хеллес<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Крафтовое, 4,7%</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Коникс Молоко Убежало<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">450 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Крафтовое, 5%</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Коникс Бланш Ма Шери<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">450 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Крафтовое, 4,5%</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Чериво «Чайе Домашний»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Крафтовое</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Чериво «Тёмное Мягкое»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+        <p class="dish__desc">Крафтовое</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Хугарден»</span>
+          <span class="dish__mass">450 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">240 ₽</span>
+        </p>
+        <p class="dish__desc">Безалкогольное</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Кружево»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">450 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">240 ₽</span>
+        </p>
+        <p class="dish__desc">Безалкогольное</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Смородиновый компотик<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">450 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">550 ₽</span>
+        </p>
+        <p class="dish__desc">Медовуха, 6%</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Мёд с шиповником и рябиной<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">450 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">550 ₽</span>
+        </p>
+        <p class="dish__desc">Медовуха, 6%</p>
+      </li>
+      </ul>
+    </section>
+    <section class="cat" id="c-wine" aria-labelledby="c-wine-t">
+      <header class="cat__head">
+        <h3 class="cat__title" id="c-wine-t">Вино</h3>
+        <span class="cat__count">18</span>
+        <button class="cat__toggle" type="button" aria-expanded="true" aria-controls="c-wine-b"><span class="cat__toggle-label">свернуть</span></button>
+      </header>
+      <ul class="dishes" id="c-wine-b">
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Ламбруско Дэль Эмилия»</span>
+          <span class="dish__mass">750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">2 300 ₽</span>
+        </p>
+        <p class="dish__desc">Игристое, красное полусладкое (Италия)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Альфабето»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">2 400 ₽</span>
+        </p>
+        <p class="dish__desc">Игристое, белое брют (Италия)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Буржуа голд»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">2 100 ₽</span>
+        </p>
+        <p class="dish__desc">Игристое, брют (Россия)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Мост Уонтед Просекко Органик»</span>
+          <span class="dish__mass">750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">2 700 ₽</span>
+        </p>
+        <p class="dish__desc">Игристое, брют (Италия)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Бруни Асти»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">3 100 ₽</span>
+        </p>
+        <p class="dish__desc">Игристое, белое сладкое (Италия)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Виня История»</span>
+          <span class="dish__mass">150 / 750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">530 / 2 600 ₽</span>
+        </p>
+        <p class="dish__desc">Красное, полусладкое (Испания)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Монтепульчано»</span>
+          <span class="dish__mass">150 / 750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">590 / 2 900 ₽</span>
+        </p>
+        <p class="dish__desc">Красное, сухое (Италия)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Мост Уонтед Шираз»</span>
+          <span class="dish__mass">750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">2 900 ₽</span>
+        </p>
+        <p class="dish__desc">Красное, сухое (Австралия)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Саперави»</span>
+          <span class="dish__mass">750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">2 900 ₽</span>
+        </p>
+        <p class="dish__desc">Красное, сухое (Грузия)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Киндзмараули»</span>
+          <span class="dish__mass">750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">2 900 ₽</span>
+        </p>
+        <p class="dish__desc">Красное, полусладкое (Грузия)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Виня История»</span>
+          <span class="dish__mass">150 / 750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">530 / 2 600 ₽</span>
+        </p>
+        <p class="dish__desc">Белое, полусладкое (Испания)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Джек и Джен мускат Оттонель»</span>
+          <span class="dish__mass">150 / 750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">520 / 2 500 ₽</span>
+        </p>
+        <p class="dish__desc">Белое, полусладкое (Австралия)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Пино Гриджио»</span>
+          <span class="dish__mass">150 / 750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">530 / 2 600 ₽</span>
+        </p>
+        <p class="dish__desc">Белое, сухое (Италия)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Цинандали»</span>
+          <span class="dish__mass">150 / 750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">590 / 2 900 ₽</span>
+        </p>
+        <p class="dish__desc">Белое, сухое (Грузия)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Рислинг»</span>
+          <span class="dish__mass">750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">2 900 ₽</span>
+        </p>
+        <p class="dish__desc">Белое, полусухое (Германия)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Ежевичное</span>
+          <span class="dish__mass">750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">1 900 ₽</span>
+        </p>
+        <p class="dish__desc">Плодовое вино (Армения)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Гранатовое</span>
+          <span class="dish__mass">750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">1 900 ₽</span>
+        </p>
+        <p class="dish__desc">Плодовое вино (Армения)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Малиновое</span>
+          <span class="dish__mass">750 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">1 900 ₽</span>
+        </p>
+        <p class="dish__desc">Плодовое вино (Армения)</p>
+      </li>
+      </ul>
+    </section>
+    <section class="cat" id="c-bar" aria-labelledby="c-bar-t">
+      <header class="cat__head">
+        <h3 class="cat__title" id="c-bar-t">Коктейли и бар</h3>
+        <span class="cat__count">30</span>
+        <button class="cat__toggle" type="button" aria-expanded="true" aria-controls="c-bar-b"><span class="cat__toggle-label">свернуть</span></button>
+      </header>
+      <ul class="dishes" id="c-bar-b">
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Белый русский»</span>
+          <span class="dish__mass">120 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">510 ₽</span>
+        </p>
+        <p class="dish__desc">Водка, ликёр, сливки, корица</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Шишкин»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">350 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">660 ₽</span>
+        </p>
+        <p class="dish__desc">Ром-охотник «Ориджинал», сироп сосновый, сок яблочный, цукаты из сосновых шишек</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Душа русского севера»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">350 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">550 ₽</span>
+        </p>
+        <p class="dish__desc">Настойка чёрномородиновая собственного приготовления, сироп чёрной смородины, тоник, мята</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Царская ягода»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">250 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">550 ₽</span>
+        </p>
+        <p class="dish__desc">Настойка морковная, игристое, сироп из тростникового сахара, апельсиновый смузи, мята</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Пина колада со вологодским мороженым<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">400 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">490 / 460 ₽</span>
+        </p>
+        <p class="dish__desc">Ром, мороженое сливочное вологодское, сок ананас, сироп кокосовый, мята</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Негрони»</span>
+          <span class="dish__mass">300 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">470 ₽</span>
+        </p>
+        <p class="dish__desc">Джин, красный вермут, биттер</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Май Тай Лайт»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">350 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">550 ₽</span>
+        </p>
+        <p class="dish__desc">Сок апельсиновый, сок ананасовый, ром белый, ром старый, апельсиновый ликёр, сироп гренадин</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Тайский Бурбон»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">250 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">490 ₽</span>
+        </p>
+        <p class="dish__desc">Бурбон, вермут «Мартини», ликёр «Трипл сек», сироп ананасовый, сироп мандариновый</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Апероль Шприц»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">350 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">550 / 490 ₽</span>
+        </p>
+        <p class="dish__desc">Апероль, просекко, содовая, апельсин / сироп «апероль», содовая, апельсин</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">«Мартини Фиеро Тоник»</span>
+          <span class="dish__mass">400 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">550 ₽</span>
+        </p>
+        <p class="dish__desc">Вермут «Мартини Фиеро», тоник</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Мартини в ассортименте</span>
+          <span class="dish__mass">100 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">430 ₽</span>
+        </p>
+        <p class="dish__desc">Вермут</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Текила</span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">390 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Виски «Мейкерс Марк»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">650 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Виски «Джемесон»</span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">540 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Виски «Баллантайнс»</span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">350 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Ром «Оакхарт Ориджинал»</span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">370 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Джин «Баптистер»</span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">290 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Коньяк «Курвуазье VSOP»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">980 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Коньяк «Арарат 3*»</span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">330 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Коньяк «Арарат 5*»</span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">380 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Бальзам «Старая Вологда»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">50 / 500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">220 / 1 600 ₽</span>
+        </p>
+        <p class="dish__desc">Крепкий алкогольный напиток 40%, производство расположено в западном районе Русского севера, на природном артезианском источнике</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Резной палисад</span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">190 ₽</span>
+        </p>
+        <p class="dish__desc">Водка</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Водка по талонам</span>
+          <span class="dish__mass">250 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">950 ₽</span>
+        </p>
+        <p class="dish__desc">Водка, которую отпускают в прошлом по талонам, за чистоту и прозрачность, данные по статистки в ценах, имеющих ценность</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Русский стандарт</span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">250 ₽</span>
+        </p>
+        <p class="dish__desc">Водка</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Царская оригинальная</span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">250 ₽</span>
+        </p>
+        <p class="dish__desc">Водка</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Целовальник</span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">350 ₽</span>
+        </p>
+        <p class="dish__desc">Водка</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Онегин<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">350 ₽</span>
+        </p>
+        <p class="dish__desc">Водка</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Сет настоек<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">200 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">880 ₽</span>
+        </p>
+        <p class="dish__desc">4 настойки в ассортименте (уточняйте у проводника)</p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Настойки собственного приготовления: «Клюквенная», «Малиновая», «Хреновуха», «Поморочка», «Смородиновая», «Брусничная», «Клубника-базилик», «Морошковая», «Щавелевая», «Пивный лимон»<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">50 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">220 ₽</span>
+        </p>
+      </li>
+      <li class="dish">
+        <p class="dish__row">
+          <span class="dish__name">Настойка в фирменной бутылке<i class="dish__new">новинка</i></span>
+          <span class="dish__mass">200 / 500 мл</span>
+          <span class="dish__lead" aria-hidden="true"></span>
+          <span class="dish__price">880 / 2 200 ₽</span>
+        </p>
+      </li>
+      </ul>
+    </section>
+      </div>
+
+      <p class="menu__foot">206 позиций в печатной карте. Состав и цены могут меняться — актуальные уточняйте у проводника.</p>
+      <!--MENU:END-->
+        </div>
+        <div class="menu__fade" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ РЕЛЬСОВАЯ ЛИНИЯ + ВТОРОЙ ПРОЕЗД ============ -->
+  <div class="rail rail--divider" id="rail-divider" aria-hidden="true">
+    <div class="rail__thread rail__thread--a"></div>
+    <div class="rail__sleepers"></div>
+    <div class="rail__thread rail__thread--b"></div>
+
+    <div class="rail-train" id="rail-train">
+      <!-- локомотив: то же изображение, что на первом экране, свои id у клипов -->
+      <svg class="rail-train__loco" viewBox="0 0 1800 870" focusable="false" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <clipPath id="wheel2A"><circle cx="336" cy="694" r="166"></circle></clipPath>
+          <clipPath id="wheel2B"><circle cx="720" cy="694" r="166"></circle></clipPath>
+          <mask id="wheelHoles2" maskUnits="userSpaceOnUse" x="0" y="0" width="1800" height="934">
+            <rect x="0" y="0" width="1800" height="934" fill="#fff"></rect>
+            <circle cx="336" cy="694" r="166" fill="#000"></circle>
+            <circle cx="720" cy="694" r="166" fill="#000"></circle>
+          </mask>
+        </defs>
+        <image href="assets/loco.png" xlink:href="assets/loco.png" width="1800" height="934" mask="url(#wheelHoles2)"></image>
+        <g class="rt-wheel" clip-path="url(#wheel2A)" style="--cx:336px;--cy:694px">
+          <image href="assets/loco.png" xlink:href="assets/loco.png" width="1800" height="934"></image>
+        </g>
+        <g class="rt-wheel" clip-path="url(#wheel2B)" style="--cx:720px;--cy:694px">
+          <image href="assets/loco.png" xlink:href="assets/loco.png" width="1800" height="934"></image>
+        </g>
+      </svg>
+
+      <!-- вагон с напитками в гранёных стаканах -->
+      <svg class="rail-train__wagon" viewBox="0 0 800 870" focusable="false" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="wgBrass" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#D9BE86"></stop>
+            <stop offset=".55" stop-color="#C0A062"></stop>
+            <stop offset="1" stop-color="#8A6F3B"></stop>
+          </linearGradient>
+          <linearGradient id="wgAmber" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#D9924A"></stop>
+            <stop offset="1" stop-color="#A95F1C"></stop>
+          </linearGradient>
+          <linearGradient id="wgRed" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#BC5442"></stop>
+            <stop offset="1" stop-color="#83301F"></stop>
+          </linearGradient>
+        </defs>
+
+        <!-- сцепка уходит под кабину локомотива -->
+        <rect x="0" y="686" width="96" height="16" rx="5" fill="#8A6F3B"></rect>
+        <circle cx="88" cy="694" r="11" fill="url(#wgBrass)"></circle>
+
+        <!-- колёса -->
+        <g class="wg-wheel" style="--cx:170px;--cy:770px">
+          <circle cx="170" cy="770" r="86" fill="none" stroke="url(#wgBrass)" stroke-width="30"></circle>
+          <g stroke="url(#wgBrass)" stroke-width="14" stroke-linecap="round">
+            <line x1="170" y1="704" x2="170" y2="836"></line>
+            <line x1="113" y1="737" x2="227" y2="803"></line>
+            <line x1="113" y1="803" x2="227" y2="737"></line>
+          </g>
+          <circle cx="170" cy="770" r="30" fill="none" stroke="#8A6F3B" stroke-width="8"></circle><circle cx="170" cy="770" r="20" fill="url(#wgBrass)"></circle>
+        </g>
+        <g class="wg-wheel" style="--cx:630px;--cy:770px">
+          <circle cx="630" cy="770" r="86" fill="none" stroke="url(#wgBrass)" stroke-width="30"></circle>
+          <g stroke="url(#wgBrass)" stroke-width="14" stroke-linecap="round">
+            <line x1="630" y1="704" x2="630" y2="836"></line>
+            <line x1="573" y1="737" x2="687" y2="803"></line>
+            <line x1="573" y1="803" x2="687" y2="737"></line>
+          </g>
+          <circle cx="630" cy="770" r="30" fill="none" stroke="#8A6F3B" stroke-width="8"></circle><circle cx="630" cy="770" r="20" fill="url(#wgBrass)"></circle>
+        </g>
+
+        <!-- рама и настил -->
+        <rect x="26" y="618" width="748" height="40" rx="6" fill="url(#wgBrass)"></rect>
+        <rect x="26" y="618" width="748" height="6" rx="3" fill="#D9BE86" opacity=".7"></rect>
+        <rect x="50" y="658" width="700" height="22" rx="4" fill="#8A6F3B"></rect>
+        <rect x="118" y="618" width="12" height="40" fill="#8A6F3B" opacity=".4"></rect>
+        <rect x="392" y="618" width="12" height="40" fill="#8A6F3B" opacity=".4"></rect>
+        <rect x="666" y="618" width="12" height="40" fill="#8A6F3B" opacity=".4"></rect>
+        <rect x="16" y="630" width="18" height="50" rx="3" fill="url(#wgBrass)"></rect>
+        <rect x="766" y="630" width="18" height="50" rx="3" fill="url(#wgBrass)"></rect>
+
+        <!-- поднос -->
+        <rect x="126" y="601" width="548" height="17" rx="4" fill="url(#wgBrass)"></rect>
+
+        <!-- гранёные стаканы -->
+        <g class="wg-glasses">
+          <g>
+            <path d="M138 470 L262 470 L254 601 L146 601 Z" fill="url(#wgAmber)"></path>
+            <path d="M135 395 L146 601 L254 601 L265 395" fill="none" stroke="url(#wgBrass)" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"></path>
+            <ellipse cx="200" cy="395" rx="65" ry="13" fill="none" stroke="url(#wgBrass)" stroke-width="9"></ellipse>
+            <line x1="176" y1="404" x2="181" y2="596" stroke="#8A6F3B" stroke-width="5" opacity=".5"></line>
+            <line x1="224" y1="404" x2="219" y2="596" stroke="#8A6F3B" stroke-width="5" opacity=".5"></line>
+          </g>
+          <g>
+            <path d="M338 470 L462 470 L454 601 L346 601 Z" fill="url(#wgRed)"></path>
+            <path d="M335 395 L346 601 L454 601 L465 395" fill="none" stroke="url(#wgBrass)" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"></path>
+            <ellipse cx="400" cy="395" rx="65" ry="13" fill="none" stroke="url(#wgBrass)" stroke-width="9"></ellipse>
+            <line x1="376" y1="404" x2="381" y2="596" stroke="#8A6F3B" stroke-width="5" opacity=".5"></line>
+            <line x1="424" y1="404" x2="419" y2="596" stroke="#8A6F3B" stroke-width="5" opacity=".5"></line>
+          </g>
+          <g>
+            <path d="M538 470 L662 470 L654 601 L546 601 Z" fill="url(#wgAmber)"></path>
+            <path d="M535 395 L546 601 L654 601 L665 395" fill="none" stroke="url(#wgBrass)" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"></path>
+            <ellipse cx="600" cy="395" rx="65" ry="13" fill="none" stroke="url(#wgBrass)" stroke-width="9"></ellipse>
+            <line x1="576" y1="404" x2="581" y2="596" stroke="#8A6F3B" stroke-width="5" opacity=".5"></line>
+            <line x1="624" y1="404" x2="619" y2="596" stroke="#8A6F3B" stroke-width="5" opacity=".5"></line>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- ============ 4. ЗАЛ ============ -->
+  <section class="hall" id="hall">
+    <div class="hall__head">
+      <p class="section-label"><span>03</span> Зал</p>
+      <h2 class="hall__title">Кирпич, дерево и&nbsp;рельсы вдоль стола</h2>
+    </div>
+
+    <div class="hall__grid">
+      <figure class="hall__item hall__item--wide">
+        <img src="assets/hall-1.jpg" alt="Длинный деревянный стол в зале ресторана, тёплый свет" width="1280" height="853" loading="lazy">
+      </figure>
+      <figure class="hall__item">
+        <img src="assets/hall-2.jpg" alt="Зал с кирпичной стеной, афишами и полками с моделями поездов" width="1100" height="733" loading="lazy">
+      </figure>
+      <figure class="hall__item">
+        <img src="assets/hall-3.jpg" alt="Диваны у высоких окон в зале ресторана" width="1100" height="733" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 5. БРОНЬ ============ -->
+  <section class="booking" id="booking">
+    <div class="booking__panel">
+      <div class="booking__intro">
+        <p class="section-label section-label--dark"><span>04</span> Бронь</p>
+        <h2 class="booking__title">Забронировать стол</h2>
+        <p class="booking__lead">Позвоним и&nbsp;подтвердим время. Для компаний больше восьми человек — телефон в&nbsp;подвале.</p>
+      </div>
+
+      <form class="form" id="booking-form" novalidate>
+        <div class="form__row">
+          <label class="field">
+            <span class="field__label">Дата</span>
+            <input class="field__input" type="date" name="date" id="field-date" required>
+          </label>
+          <label class="field">
+            <span class="field__label">Время</span>
+            <select class="field__input" name="time" required>
+              <option value="12:00">12:00</option>
+              <option value="14:00">14:00</option>
+              <option value="16:00">16:00</option>
+              <option value="18:00" selected>18:00</option>
+              <option value="20:00">20:00</option>
+              <option value="22:00">22:00</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field__label">Гостей</span>
+            <select class="field__input" name="guests" required>
+              <option>1</option>
+              <option>2</option>
+              <option selected>3</option>
+              <option>4</option>
+              <option>5</option>
+              <option>6</option>
+              <option>7</option>
+              <option>8</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="form__row">
+          <label class="field">
+            <span class="field__label">Имя</span>
+            <input class="field__input" type="text" name="name" placeholder="Как к вам обращаться" autocomplete="name" required>
+          </label>
+          <label class="field">
+            <span class="field__label">Телефон</span>
+            <input class="field__input" type="tel" name="phone" placeholder="+7 900 000-00-00" autocomplete="tel" inputmode="tel" required>
+          </label>
+        </div>
+
+        <div class="form__submit">
+          <button class="btn btn--primary btn--wide" type="submit">Отправить заявку</button>
+          <p class="form__hint">Прототип: заявка никуда не отправляется.</p>
+        </div>
+      </form>
+
+      <div class="accepted" id="accepted" role="status" aria-live="polite" hidden>
+        <p class="accepted__title">Заявка принята</p>
+        <p class="accepted__text" id="accepted-text">Стол на 3 человека, 18:00. Позвоним, чтобы подтвердить.</p>
+        <button class="link-btn" type="button" id="again">Оставить ещё одну</button>
+      </div>
+
+      <div class="rail rail--form" id="form-rail" aria-hidden="true">
+        <div class="rail__thread rail__thread--a"></div>
+        <div class="rail__sleepers"></div>
+        <div class="rail__thread rail__thread--b"></div>
+
+        <div class="wagon" id="wagon">
+          <span class="wagon__plate">заявка принята</span>
+          <span class="wagon__deck"></span>
+          <span class="wagon__wheel wagon__wheel--1"></span>
+          <span class="wagon__wheel wagon__wheel--2"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ 6. ПОДВАЛ ============ -->
+<footer class="footer">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <span class="brand__seal brand__seal--lg"><img src="assets/logo.png" alt="Логотип ресторана «Паровозовъ»" width="88" height="88"></span>
+      <p class="footer__name">Паровозовъ</p>
+      <p class="footer__addr">Вологда, ул. Ленинградская, 97б<br>ул. Герцена, 2а</p>
+    </div>
+
+    <div class="footer__contacts">
+      <p class="footer__label">Связаться</p>
+      <a class="footer__phone" href="tel:+79212576809">+7 (921) 257-68-09</a>
+      <ul class="footer__links">
+        <li><a href="https://vk.com/parovozovvologda" target="_blank" rel="noopener">ВКонтакте</a></li>
+        <li><a href="#menu">Меню</a></li>
+        <li><a href="#booking">Бронь</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__proto">
+      <p class="footer__label">Прототип</p>
+      <p>Демо-макет для обсуждения, не&nbsp;официальный сайт ресторана.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
